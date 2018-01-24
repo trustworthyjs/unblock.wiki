@@ -1,4 +1,4 @@
-#Models
+# Models
 ## User (already in db)
 ## Data Analysis
 * wcVerbs : `Sequelize.JSON`
