@@ -1,0 +1,46 @@
+# Milestones
+2 preset modes: Free Writing and Mindful Journaling and Custom
+ 
+# Smart journaling app
+*-applying natural language API to text post
+-produces metrics and analyzes posts to show you trends in thought
+-makes writing easier (freewriting and mindful journaling)
+
+
+##EMAIL COLLIN about POC 1/24
+(5d)
+##PROOF OF CONCEPT Friday 1/26 
+-a text editor that save / be processed through 2 different natural language API
+-feature: prompts during writing
+(3d)
+##BETA / MVP Wednesday 1/31
+-
+(7d)
+##F/F NIGHT Wdnesday 2/7
+(2d)
+**PRACTICE DEMO Friday 2/9**
+(3d)
+##FB DEMO Tuesday 2/12
+
+V1 - text editor (basic)
+
+*Basic Features:
+- nice UI for past things
+- no underline grammar
+- streaks / goals
+- highlighting with tags that can be queried
+- exporting
+- NLP / D3 tracking trends or patterns (word bubble graphs?) {can see all together or see just from FW or MJ)
+- search bar
+- email notification for if haven't logged in
+- encryption
+
+* Features:
+- word count / time goal for post
+- visual cues
+- random topic generator -> could pull trends ?
+- prompts (different for mindfulness vs freewriting)
+- prompts based on calendar events / notifications
+- timer
+- background noise / ambient music
+- zoom in on the current line / non-editable
