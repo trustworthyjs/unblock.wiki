@@ -34,7 +34,7 @@
 * produces metrics and analyzes posts to show you trends in thought
 * makes writing easier (freewriting and mindful journaling)
 
-*Basic Features:
+* Basic Features:
 - nice UI for past things
 - no underline grammar
 - streaks / goals
