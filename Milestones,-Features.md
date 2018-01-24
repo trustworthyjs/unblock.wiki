@@ -1,11 +1,11 @@
 # Milestones
 
 1. EMAIL COLLIN about POC 1/24
-> (5d)
+> (2d)
 2. PROOF OF CONCEPT Friday 1/26 
 * a text editor that save / be processed through 2 different natural language API
 * prompts during writing
-> (3d)
+> (5d)
 3. BETA / MVP Wednesday 1/31
 * visual cues
 * NPL data analysis /processing
