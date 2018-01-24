@@ -30,12 +30,9 @@
 
 # Smart journaling app
 *Applying natural language API to text post*
--2 preset modes: Free Writing and Mindful Journaling and Custom
--produces metrics and analyzes posts to show you trends in thought
--makes writing easier (freewriting and mindful journaling)
-
-
-V1 - text editor (basic)
+* preset modes: Free Writing and Mindful Journaling and Custom
+* produces metrics and analyzes posts to show you trends in thought
+* makes writing easier (freewriting and mindful journaling)
 
 *Basic Features:
 - nice UI for past things
