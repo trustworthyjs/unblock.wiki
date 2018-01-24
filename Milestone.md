@@ -1,11 +1,4 @@
 # Milestones
-2 preset modes: Free Writing and Mindful Journaling and Custom
- 
-# Smart journaling app
-*-applying natural language API to text post
--produces metrics and analyzes posts to show you trends in thought
--makes writing easier (freewriting and mindful journaling)
-
 
 1. EMAIL COLLIN about POC 1/24
 (5d)
@@ -20,6 +13,14 @@
 5. **PRACTICE DEMO Friday 2/9**
 (3d)
 6. FB DEMO Tuesday 2/12
+ 
+
+# Smart journaling app
+*Applying natural language API to text post*
+-2 preset modes: Free Writing and Mindful Journaling and Custom
+-produces metrics and analyzes posts to show you trends in thought
+-makes writing easier (freewriting and mindful journaling)
+
 
 V1 - text editor (basic)
 
