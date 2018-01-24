@@ -19,7 +19,6 @@
 ### Notebook
 * title: default to id / user can edit
 * cover: ENUM 
-### Highlights
 
 # Associations
 * `Notebook.hasMany(Entry)`
