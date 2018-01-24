@@ -7,20 +7,19 @@
 -makes writing easier (freewriting and mindful journaling)
 
 
-##EMAIL COLLIN about POC 1/24
+1. EMAIL COLLIN about POC 1/24
 (5d)
-##PROOF OF CONCEPT Friday 1/26 
+2. PROOF OF CONCEPT Friday 1/26 
 -a text editor that save / be processed through 2 different natural language API
 -feature: prompts during writing
 (3d)
-##BETA / MVP Wednesday 1/31
--
+3. BETA / MVP Wednesday 1/31
 (7d)
-##F/F NIGHT Wdnesday 2/7
+4. F/F NIGHT Wdnesday 2/7
 (2d)
-**PRACTICE DEMO Friday 2/9**
+5. **PRACTICE DEMO Friday 2/9**
 (3d)
-##FB DEMO Tuesday 2/12
+6. FB DEMO Tuesday 2/12
 
 V1 - text editor (basic)
 
