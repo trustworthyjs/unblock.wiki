@@ -19,9 +19,12 @@
 ### Notebook
 * title: default to id / user can edit
 * cover: ENUM 
+### Highlights
 
 # Associations
 * `Notebook.hasMany(Entry)`
 * `Entry.belongsTo(Notebook)`
+* `User.hasMany(Notebook)`
 * `User.hasOne(Data)`
 * `Data.belongsTo(User)`
+* do we need `Entry.belongsTo(User)`?
