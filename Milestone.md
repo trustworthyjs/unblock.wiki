@@ -5,7 +5,7 @@
 2. PROOF OF CONCEPT Friday 1/26 
 * a text editor that save / be processed through 2 different natural language API
 * prompts during writing
-(3d)
+> (3d)
 3. BETA / MVP Wednesday 1/31
 * visual cues
 * NPL data analysis /processing
@@ -15,16 +15,16 @@
 * word count / time goal
 * UI for past posts
 * pulling highlighted text
-(7d)
+> (7d)
 4. F/F NIGHT Wednesday 2/7
 * search posts
 * streaks / goals
 * background music
 * beautiful UI
 * categorize into notebooks
-(2d)
+> (2d)
 5. **PRACTICE DEMO Friday 2/9**
-(3d)
+> (3d)
 6. FB DEMO Tuesday 2/12
 
 
