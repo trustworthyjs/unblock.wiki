@@ -24,4 +24,4 @@
 * `Notebook.hasMany(Entry)`
 * `Entry.belongsTo(Notebook)`
 * `User.hasOne(Data)`
-* `Data.hasOne(User)`
+* `Data.belongsTo(User)`
