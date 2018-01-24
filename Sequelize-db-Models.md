@@ -1,12 +1,17 @@
 # Models
 ### User (already in db)
-### Data Analysis
+### Data
 * wcVerbs : `Sequelize.JSON`
 * wcNouns: `Sequelize.JSON`
 * wcTopics: `Sequelize.JSON`
 * wcPeople: `Sequelize.JSON`
 * entities: `Sequelize.JSON`
-* 
+* tones: `Sequelize.JSON`
+* personality: `Sequelize.JSON`
+* needs: `Sequelize.JSON`
+* value: `Sequelize.JSON`
+* userId (created by association)
+* may need a getter method for parsing data into thunk
 ### Entry
 * title: default day / time and user can edit
 * content: `TEXT`
@@ -18,3 +23,5 @@
 # Associations
 * `Notebook.hasMany(Entry)`
 * `Entry.belongsTo(Notebook)`
+* `User.hasOne(Data)`
+* `Data.hasOne(User)`
