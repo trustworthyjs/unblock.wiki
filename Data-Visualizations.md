@@ -1,3 +1,4 @@
+# Writing
 ## Word Cloud
 - **word count data**
 - change for each type
@@ -13,7 +14,7 @@
 
 
 
-
+#Mindulfulness
 ## Personality 
 - **personality big 5 traits**
 - dendrograph or star plot/radar chart
